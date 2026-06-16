@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-light fixed-top bg-info">
+      <div class="container-fluid">
+        <a class="navbar-brand ms-5" href="#">📚Perpustakaan</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarCollapse"
+          aria-controls="navbarCollapse"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav ms-auto me-5 mb-2 mb-md-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#Home">Home</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#About">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Buku">Daftar Buku</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Form">Form</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="Home"></section>
+        <div id="carouselPerpus" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="image/perpus.jpeg" class="d-block w-100" height="500">
+                    <div class="carousel-caption">
+                        <h2>Selamat Datang di Perpustakaan Digital</h2>
+                        <p>Membaca membuka jendela dunia</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="image/perpustakaan.jpg" class="d-block w-100" height="500">
+                    <div class="carousel-caption">
+                        <h2>Koleksi Buku Lengkap</h2>
+                        <p>Ribuan buku siap dipinjam</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="image/buku.webp" class="d-block w-100" height="500">
+                    <div class="carousel-caption">
+                        <h2>Layanan Peminjaman Mudah</h2>
+                        <p>Cepat dan praktis</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+            <section id="About">
+                <div class="b-example-divider"></div>
+        <section class="container my-5" id="about">
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+                    <img src="image/lorong.jpg"
+                        class="img-fluid rounded shadow"
+                        alt="Perpustakaan">
+                </div>
+
+                <div class="col-md-6">
+                    <h2 class="fw-bold">Tentang Perpustakaan Kami</h2>
+                    <p>
+                        Perpustakaan Digital merupakan tempat yang menyediakan
+                        berbagai koleksi buku pendidikan, novel, ensiklopedia,
+                        dan referensi akademik untuk membantu meningkatkan
+                        minat baca masyarakat.
+                    </p>
+
+                    <p>
+                        Dengan sistem peminjaman yang mudah dan koleksi yang
+                        terus diperbarui, kami berkomitmen memberikan layanan
+                        terbaik bagi seluruh pengunjung.
+                    </p>
+                </div>
+
+            </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselPerpus" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselPerpus" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+
+                <div class="container my-5">
+            <div class="row text-center">
+
+                <div class="col-md-4 mb-3">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h1>📚</h1>
+                            <h3>1500</h3>
+                            <p>Total Buku</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h1>👥</h1>
+                            <h3>350</h3>
+                            <p>Anggota</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h1>📖</h1>
+                            <h3>120</h3>
+                            <p>Buku Dipinjam</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </section>
+
+
+        <section id="Buku">
+            <div class="b-example-divider"></div>
+    <table class="table table-striped table-hover mx-auto" style="width: 80%; margin-top: 2rem;">
+    <thead class="table-primary">
+        <tr>
+            <th>No</th>
+            <th>Judul Buku</th>
+            <th>Penulis</th>
+            <th>Tahun</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Laskar Pelangi</td>
+            <td>Andrea Hirata</td>
+            <td>2005</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Bumi</td>
+            <td>Tere Liye</td>
+            <td>2014</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Negeri 5 Menara</td>
+            <td>Ahmad Fuadi</td>
+            <td>2009</td>
+        </tr>
+    
+        <tr>
+            <td>4</td>
+            <td>Hujan</td>
+            <td>Tere Liye</td>
+            <td>2016</td>
+        </tr>
+    
+        <tr>
+            <td>5</td>
+            <td>Si Anak Kuat</td>
+            <td>Tere Liye</td>
+            <td>2018</td>
+        </tr>
+    
+        <tr>
+            <td>6</td>
+            <td>Juang</td>
+            <td>Fiersa Besari</td>
+            <td>2017</td>
+        </tr>
+    </tbody>
+    </table>
+        </section>
+    
+        <section id="Form">
+            <div class="b-example-divider"></div>
+    <section class="container my-5" id="form">
+    <h2 class="text-center mb-4">Form Peminjaman Buku</h2>
+
+    <form>
+        <div class="mb-3">
+            <label class="form-label">Nama Lengkap</label>
+            <input type="text" class="form-control" placeholder="Masukkan nama">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Kelas</label>
+            <input type="text" class="form-control" placeholder="Masukkan kelas">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Judul Buku</label>
+            <select class="form-select">
+                <option>Pilih Buku</option>
+                <option>Laskar Pelangi</option>
+                <option>Bumi</option>
+                <option>Negeri 5 Menara</option>
+                <option>Hujan</option>
+                <option>Si Anak Kuat</option>
+                <option>Juang</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Tanggal Peminjaman</label>
+            <input type="date" class="form-control">
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Pinjam Buku
+        </button>
+    </form>
+    </section>
+    </section>
+
+
+    <section id="Contact">
+    <div class="b-example-divider"></div>
+      <div class="bg-light text-secondary px-4 py-5 text-center">
+        <div class="py-5">
+          <h1 class="display-5 fw-bold text-black">Contact Us</h1>
+          <div class="col-lg-6 mx-auto">
+            <p class="fs-5 mb-4">
+                Jika Anda memiliki pertanyaan atau ingin menghubungi kami, 
+                jangan ragu untuk mengirim email atau menelepon. 
+                Kami siap membantu Anda!
+            </p>
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+              <button
+                type="button"
+                class="btn btn-outline-info btn-lg px-4 me-sm-3 fw-bold"
+              >
+                Email me
+              </button>
+              <button type="button" class="btn btn-outline-success btn-lg px-4">
+                Call me
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+
+        <div class="b-example-divider"></div>
+    <div class="container">
+      <footer class="py-3 my-4">
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2 text-body-secondary">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2 text-body-secondary">Features</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2 text-body-secondary">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2 text-body-secondary">FAQs</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2 text-body-secondary">About</a>
+          </li>
+        </ul>
+        <p class="text-center text-body-secondary">&copy; 2025 Company, Inc</p>
+      </footer>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
